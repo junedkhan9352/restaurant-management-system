@@ -1,0 +1,105 @@
+{
+    "bills": [
+        {
+            "bill_no": "BILL-20261201-D81AA9",
+            "customer": "arman",
+            "date": "2026-12-01",
+            "items": [
+                {
+                    "name": "Hakka Noodles",
+                    "size": "Full",
+                    "quantity": 2,
+                    "price": 150,
+                    "amount": 300
+                }
+            ],
+            "subtotal": 300,
+            "gst": 15.0,
+            "grand_total": 315.0,
+            "status": "paid"
+        },
+        {
+            "bill_no": "BILL-20261201-D22F52",
+            "customer": "rehan",
+            "date": "2026-12-01",
+            "items": [
+                {
+                    "name": "Hakka Noodles",
+                    "size": "Full",
+                    "quantity": 2,
+                    "price": 150,
+                    "amount": 300
+                }
+            ],
+            "subtotal": 300,
+            "gst": 15.0,
+            "grand_total": 315.0,
+            "payment_method": "UPI",
+            "status": "paid"
+        },
+        {
+            "bill_no": "BILL-20261202-8E4908",
+            "customer": "sarik",
+            "date": "2026-12-02",
+            "items": [
+                {
+                    "name": "Strawberry Shake",
+                    "size": "Full",
+                    "quantity": 1,
+                    "price": 140,
+                    "amount": 140
+                },
+                {
+                    "name": "Garlic Naan",
+                    "size": "Half",
+                    "quantity": 1,
+                    "price": 35,
+                    "amount": 35
+                }
+            ],
+            "subtotal": 175,
+            "gst": 8.75,
+            "grand_total": 183.75,
+            "payment_method": "Cash",
+            "status": "paid"
+        },
+        {
+            "bill_no": "BILL-20261202-688373",
+            "customer": "ziya",
+            "date": "2026-12-02",
+            "items": [
+                {
+                    "name": "paneer tikka",
+                    "size": "Half",
+                    "quantity": 1,
+                    "price": 220,
+                    "amount": 220
+                }
+            ],
+            "subtotal": 220,
+            "gst": 11.0,
+            "grand_total": 231.0,
+            "payment_method": "UPI",
+            "status": "paid"
+        },
+        {
+            "bill_no": "BILL-20261202-931115",
+            "customer": "rehman",
+            "date": "2026-12-02",
+            "items": [
+                {
+                    "name": "paneer tikka",
+                    "size": "Full",
+                    "quantity": 2,
+                    "price": 440,
+                    "amount": 880
+                }
+            ],
+            "subtotal": 880,
+            "gst": 44.0,
+            "grand_total": 924.0,
+            "payment_method": "UPI",
+            "status": "cancelled"
+        }
+    ]
+}

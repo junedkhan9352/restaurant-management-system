@@ -1,0 +1,49 @@
+{
+    "bookings": [
+        {
+            "booking_id": "37e7",
+            "name": "arman",
+            "mobile": "1234567890",
+            "date": "23/12/26",
+            "time": "4:00",
+            "table": "3",
+            "status": "confirmed"
+        },
+        {
+            "booking_id": "b6f7",
+            "name": "aadil",
+            "mobile": "3216549870",
+            "date": "3:00 am",
+            "time": "2:00",
+            "table": "6",
+            "status": "confirmed"
+        },
+        {
+            "booking_id": "d169",
+            "name": "sahjad",
+            "mobile": "1232122121",
+            "date": "20/9/26",
+            "time": "1:00",
+            "table": "2",
+            "status": "confirmed"
+        },
+        {
+            "booking_id": "ad02",
+            "name": "rehan",
+            "mobile": "1234567890",
+            "date": "20/11/26",
+            "time": "4:00",
+            "table": "10",
+            "status": "confirmed"
+        },
+        {
+            "booking_id": "c175",
+            "name": "tarik",
+            "mobile": "1234567890",
+            "date": "2/12/26",
+            "time": "3:00",
+            "table": "4",
+            "status": "confirmed"
+        }
+    ]
+}

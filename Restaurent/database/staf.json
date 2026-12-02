@@ -1,0 +1,56 @@
+[
+    {
+        "id": "e970",
+        "username": "ziya",
+        "mobile_number": "132324324",
+        "email": "z@gmail.com",
+        "password": "12345678",
+        "role": "staff"
+    },
+    {
+        "id": "81b6",
+        "name": "juned",
+        "email": "juned@gmail.com",
+        "password": "12334",
+        "role": "staff"
+    },
+    {
+        "id": "e5eb",
+        "name": "sarik",
+        "email": "sarik@gmail.com",
+        "password": "121313",
+        "role": "staff"
+    },
+    {
+        "id": "afac",
+        "name": "rizwan",
+        "email": "r@gmail.com",
+        "password": "12132",
+        "mobile": "1234567890",
+        "role": "staff"
+    },
+    {
+        "id": "f82a",
+        "name": "raju",
+        "email": "raju@gmail.com",
+        "password": "12345",
+        "mobile": "8989898989",
+        "role": "staff"
+    },
+    {
+        "id": "a4ee",
+        "name": "rehman",
+        "email": "r@gmail.com",
+        "password": "54321",
+        "mobile": "0987678900",
+        "role": "staff"
+    },
+    {
+        "id": "432f",
+        "name": "kayum",
+        "email": "k@gmail.com",
+        "password": "43234",
+        "mobile": "1234907868",
+        "role": "staff"
+    }
+]

@@ -1,0 +1,111 @@
+{
+    "restaurant_name": "Royal Taste",
+    "menu": {
+        "indian_food": [
+            {
+                "id": "1002",
+                "name": "Kadai Mushroom",
+                "size": {
+                    "half": 140,
+                    "full": 250
+                }
+            },
+            {
+                "id": "1003",
+                "name": "Palak Paneer",
+                "size": {
+                    "half": 120,
+                    "full": 210
+                }
+            },
+            {
+                "id": "1004",
+                "name": "Veg Kolhapuri",
+                "size": {
+                    "half": 130,
+                    "full": 220
+                }
+            }
+        ],
+        "chinese": [
+            {
+                "id": "1005",
+                "name": "Hakka Noodles",
+                "size": {
+                    "half": 80,
+                    "full": 150
+                }
+            },
+            {
+                "id": "1006",
+                "name": "Schezwan Rice",
+                "size": {
+                    "half": 90,
+                    "full": 170
+                }
+            },
+            {
+                "id": "1007",
+                "name": "Chilli Potato",
+                "size": {
+                    "half": 100,
+                    "full": 180
+                }
+            }
+        ],
+        "tandoori": [
+            {
+                "id": "1008",
+                "name": "Tandoori Roti",
+                "size": {
+                    "half": 10,
+                    "full": 20
+                }
+            },
+            {
+                "id": "1009",
+                "name": "Butter Naan",
+                "size": {
+                    "half": 25,
+                    "full": 45
+                }
+            },
+            {
+                "id": "1010",
+                "name": "Garlic Naan",
+                "size": {
+                    "half": 35,
+                    "full": 60
+                }
+            }
+        ],
+        "beverages": [
+            {
+                "id": "1011",
+                "name": "Oreo Shake",
+                "size": {
+                    "half": 70,
+                    "full": 130
+                }
+            },
+            {
+                "id": "1012",
+                "name": "Strawberry Shake",
+                "size": {
+                    "half": 80,
+                    "full": 140
+                }
+            }
+        ],
+        "indian food": [
+            {
+                "id": "1001",
+                "name": "paneer tikka",
+                "size": {
+                    "half": 220,
+                    "full": 440
+                }
+            }
+        ]
+    }
+}

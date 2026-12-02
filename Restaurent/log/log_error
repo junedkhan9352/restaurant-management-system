@@ -1,0 +1,4 @@
+2026-11-25 19:29:14,348 - log.py -ERROR - name 'slf' is not defined
+2026-11-25 19:29:16,688 - log.py -ERROR - name 'slf' is not defined
+2026-11-25 19:36:41,218 - log.py -ERROR - name 'prnt' is not defined
+ 2026-12-02 11:39:56,208 - log.py -ERROR - type object 'menu' has no attribute 'items'

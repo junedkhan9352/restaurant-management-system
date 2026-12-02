@@ -1,0 +1,71 @@
+{
+    "orders": [
+        {
+            "customer": "rehan",
+            "date": "2026-12-01",
+            "items": [
+                {
+                    "name": "Hakka Noodles",
+                    "size": "Full",
+                    "quantity": 2,
+                    "price": 150,
+                    "amount": 300
+                }
+            ],
+            "total": 300,
+            "status": "active"
+        },
+        {
+            "customer": "sarik",
+            "date": "2026-12-02",
+            "items": [
+                {
+                    "name": "Strawberry Shake",
+                    "size": "Full",
+                    "quantity": 1,
+                    "price": 140,
+                    "amount": 140
+                },
+                {
+                    "name": "Garlic Naan",
+                    "size": "Half",
+                    "quantity": 1,
+                    "price": 35,
+                    "amount": 35
+                }
+            ],
+            "total": 175,
+            "status": "active"
+        },
+        {
+            "customer": "ziya",
+            "date": "2026-12-02",
+            "items": [
+                {
+                    "name": "paneer tikka",
+                    "size": "Half",
+                    "quantity": 1,
+                    "price": 220,
+                    "amount": 220
+                }
+            ],
+            "total": 220,
+            "status": "active"
+        },
+        {
+            "customer": "rehman",
+            "date": "2026-12-02",
+            "items": [
+                {
+                    "name": "paneer tikka",
+                    "size": "Full",
+                    "quantity": 2,
+                    "price": 440,
+                    "amount": 880
+                }
+            ],
+            "total": 880,
+            "status": "cancelled"
+        }
+    ]
+}
